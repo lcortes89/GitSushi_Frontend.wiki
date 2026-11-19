@@ -8,14 +8,14 @@ Make sure you have the following installed:
 - **npm** — `npm -v`
 - **Git**
 - **mkcert** — to create trusted local HTTPS certificates ([installation guide](https://github.com/FiloSottile/mkcert#installation))
-- **The GitSushi backend running locally** on `https://localhost:8443` — see the [backend repository](https://github.com/FactoriaF5-Asturias/project-p5-digital-academy-team1-restaurant-backend)
+- **The GitSushi backend running locally** on `https://localhost:8443` — see the [backend repository](https://github.com/lcortes89/GitSushi_Backend)
 - An IDE of your choice (VS Code recommended) with the **Vue - Official** extension installed
 - **Chrome or Edge** — required for voice dictation in the profile form (Web Speech API)
 
 ## 1. Clone the repository
 
 ```bash
-git clone https://github.com/FactoriaF5-Asturias/project-p5-digital-academy-team1-restaurant-frontend.git
+git clone https://github.com/lcortes89/GitSushi_Frontend.git
 cd project-p5-digital-academy-team1-restaurant-frontend
 ```
 

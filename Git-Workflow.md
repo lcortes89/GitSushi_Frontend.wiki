@@ -20,7 +20,7 @@ gitGraph
 ```bash
 git clone https://github.com/<github-user>/project-p5-digital-academy-team1-restaurant-frontend.git
 cd project-p5-digital-academy-team1-restaurant-frontend
-git remote add upstream https://github.com/FactoriaF5-Asturias/project-p5-digital-academy-team1-restaurant-frontend.git
+git remote add upstream https://github.com/lcortes89/GitSushi_Frontend.git
 git checkout dev
 ```
 

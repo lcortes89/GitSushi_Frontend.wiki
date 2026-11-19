@@ -3,7 +3,7 @@
 **GitSushi** uses a **decoupled architecture**. This repository contains the frontend SPA only, which consumes the backend REST API over HTTPS/JSON.
 
 * **Frontend (This Repo):** Vue 3 SPA served by Vite in development (`https://localhost:5173`).
-* [**Backend Repository**](https://github.com/FactoriaF5-Asturias/project-p5-digital-academy-team1-restaurant-backend): Spring Boot REST API on `https://localhost:8443`, endpoints under `/api/v1`.
+* [**Backend Repository**](https://github.com/lcortes89/GitSushi_Backend): Spring Boot REST API on `https://localhost:8443`, endpoints under `/api/v1`.
 * **Communication:** JSON over HTTPS; session handled with `httpOnly` JWT cookies and an XSRF token.
 
 ---

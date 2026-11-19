@@ -109,7 +109,7 @@ stateDiagram-v2
 
 # Data Model
 
-The frontend consumes the entities defined by the backend. Consult the [backend Analysis and Diagrams](https://github.com/FactoriaF5-Asturias/project-p5-digital-academy-team1-restaurant-backend/wiki/Analysis-and-diagrams) page for the full database schema and the Chen / crow's foot diagrams.
+The frontend consumes the entities defined by the backend. Consult the [backend Analysis and Diagrams](https://github.com/lcortes89/GitSushi_Backend/wiki/Analysis-and-diagrams) page for the full database schema and the Chen / crow's foot diagrams.
 
 ***
 
